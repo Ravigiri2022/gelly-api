@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Hi <%= @user.name %>,</h1>
+    <p>Thanks for signing up! Please confirm your email address to activate your account.</p>
+    <p>Use this token in the <strong>confirmEmail</strong> mutation:</p>
+    <p style="font-size: 18px; font-weight: bold; letter-spacing: 1px;"><%= @confirmation_token %></p>
+    <p>This token will not expire unless you request a new one.</p>
+    <p>If you did not sign up, you can ignore this email.</p>
+  </body>
+</html>
